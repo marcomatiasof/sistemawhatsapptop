@@ -1,0 +1,33 @@
+{
+  "name": "sistemawhatsapptop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.mjs",
+    "background": "node --env-file-if-exists=.env src/launch.mjs",
+    "doctor": "node --env-file-if-exists=.env scripts/doctor.mjs",
+    "setup": "node scripts/setup.mjs",
+    "download-model": "node --env-file-if-exists=.env scripts/download-model.mjs",
+    "test": "node --test test/*.test.mjs",
+    "mcp": "node --env-file-if-exists=.env src/mcp.mjs",
+    "check-release": "node scripts/check-release.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@whiskeysockets/baileys": "7.2.0",
+    "pino": "10.4.0",
+    "playwright-core": "^1.65.2",
+    "qrcode": "1.5.4",
+    "zod": "4.6.7"
+  },
+  "description": "Atendimento e campanhas consentidas no WhatsApp, rodando no seu computador: IA com base de conhecimento, CRM, catálogo, pedidos, opt-out SAIR e acompanhamentos",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marcomatiasof/sistemawhatsapptop.git"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  }
+}
